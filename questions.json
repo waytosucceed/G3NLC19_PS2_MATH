@@ -1,0 +1,132 @@
+{
+  "heading": "G3_Multiplication tables 7 to 12",
+  "topics": [
+    {
+      "heading": "Multiplication tables 7 to 12",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": [
+      "The <b>first crystal</b> lit up with a question:<br><b>7 x 7 = 42</b><br>Is this <b>true</b> or <b>false?</b>"
+    ],
+    "options": ["True", "False"],
+    "answer": 1
+  },
+  {
+    "questionNo": 2,
+    "question": [
+      "A <b>golden light</b> shimmered beneath their feet, showing a new puzzle:<br><b>8 x 10 = 80</b><br>Do you agree?"
+    ],
+    "options": ["True", "False"],
+    "answer": 0
+  },
+  {
+    "questionNo": 3,
+    "question": [
+      "The next step only appeared if they answered correctly:<br><b>7 x 6 = 42</b><br>Is this statement <b>correct?</b>"
+    ],
+    "options": ["True", "False"],
+    "answer": 0
+  },
+  {
+    "questionNo": 4,
+    "question": [
+      "A <b>floating orb </b>revealed another challenge:<br><b>11 x 8 = 84</b><br><b>Choose wisely!</b>"
+    ],
+    "options": ["True", "False"],
+    "answer": 1
+  },
+  {
+    "questionNo": 5,
+    "question": [
+      "A hidden message glowed on the bridge’s surface:<br><b>12 x 6 = 72</b><br>Is this <b>correct?</b>"
+    ],
+    "options": ["True", "False"],
+    "answer": 0
+  },
+  {
+    "questionNo": 6,
+    "question": [
+      "A swirling mist formed numbers in the air:<br>______ x 7 = 63<br>8 x ______ = 72<br>12 x ______ = 48<br><b>Fill in the missing numbers to take the next step.</b>"
+    ],
+    "input": ["", "", ""],
+    "answer": ["9", "9", "4"]
+  },
+  {
+    "questionNo": 7,
+    "question": [
+      "The wind whispered a challenge:<br>______ x 12 = 60<br>7 x ______ = 70<br>11 x ______ = 66<br><b>Fill in the missing numbers to complete the puzzle.</b>"
+    ],
+    "input": ["", "", ""],
+    "answer": ["5", "10", "6"]
+  },
+  {
+    "questionNo": 8,
+    "question": [
+      "The bridge sparkled, revealing new numbers:<br>______ x 7 = 42<br>9 x ______ = 36<br>11 x ______ = 110<br><b>Fill in the missing numbers to move forward.</b>"
+    ],
+    "input": ["", "", ""],
+    "answer": ["6", "4", "10"]
+  },
+  {
+    "questionNo": 9,
+    "question": [
+      "The crystals pulsed with soft blue light:<br>______ x 9 = 108<br>9 x ______ = 99<br>7 x ______ = 63<br><b>Fill in the missing numbers to keep going.</b>"
+    ],
+    "input": ["", "", ""],
+    "answer": ["12", "11", "9"]
+  },
+  {
+    "questionNo": 10,
+    "question": [
+      "A gust of wind carried glowing symbols through the air:<br>6 x ______ = 66<br>8 x ______ = 88<br>12 x ______ = 96<br><b>Fill in the missing numbers to step forward.</b>"
+    ],
+    "input": ["", "", ""],
+    "answer": ["11", "11", "8"]
+  },
+  {
+    "questionNo": 11,
+    "question": [
+      "A puzzle appeared on the bridge’s shining surface:<br>12 x 9 = ______ x 12<br><b>Fill in the missing number to continue.</b>"
+    ],
+    "input": [""],
+    "answer": ["9"]
+  },
+  {
+    "questionNo": 12,
+    "question": [
+      "A glowing rune revealed an equation:<br>8 x 6 = 6 x ______<br><b>What number completes the pattern?</b>"
+    ],
+    "input": [""],
+    "answer": ["8"]
+  },
+  {
+    "questionNo": 13,
+    "question": [
+      "The final stretch of the bridge displayed one last challenge:<br>11 x 7 = ______ x 11<br><b>Find the missing number to take the last step.</b>"
+    ],
+    "input": [""],
+    "answer": ["7"]
+  },
+  {
+    "questionNo": 14,
+    "question": [
+      "The last stone of the bridge had an important test:<br><b>7 x 5 = 5 x 6</b><br>Is this <b>True</b> or <b>False</b>?"
+    ],
+    "options": ["True", "False"],
+    "answer": 1
+  },
+  {
+    "questionNo": 15,
+    "question": [
+      "As they stepped onto solid ground, the final puzzle appeared:<br><b>7 x 12 = 12 x 8</b><br>Is this <b>True</b> or <b>False</b>?"
+    ],
+    "options": ["True", "False"],
+    "answer": 1
+  }
+
+]
+
+    }
+  ]
+}
